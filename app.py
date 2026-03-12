@@ -167,7 +167,7 @@ with st.sidebar:
    Hard rules on operating limits.
 
 2. **Stage 2 — Isolation Forest**  
-   Statistical model trained on 150 nominal samples.
+   Statistical model trained on 150 warm-up samples.
     """)
 
 # ── Header ────────────────────────────────────────────────────────────────────

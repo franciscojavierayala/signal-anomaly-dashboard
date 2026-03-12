@@ -112,11 +112,7 @@ class SignalGenerator:
 
         # Build sample values
         values = {}
-        var_map = {
-            "SNR": "SNR", "Power": "Power",
-            "Frequency Offset": "Frequency Offset",
-            "Latency": "Latency", "BER": "BER",
-        }
+
         for var in VARIABLES:
             mean, std = NOMINAL[var]
             lo, hi = PHYSICAL_LIMITS[var]

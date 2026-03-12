@@ -7,8 +7,8 @@ Stage 1 — Physical validation:
     outside these bounds is immediately flagged.
 
 Stage 2 — Isolation Forest:
-    Statistical outlier detection trained on a reference pool of nominal
-    signals. Catches subtle multi-variable anomalies that pass Stage 1.
+    Statistical outlier detection trained on a reference pool of warm-up signals.
+    Catches subtle multi-variable anomalies that pass Stage 1.
 """
 
 import numpy as np
